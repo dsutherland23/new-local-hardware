@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="3M SecureFit Anti-Fog Safety Glasses">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#1E3A8A"/>
+  
+      <g transform="translate(185,155)">
+        <path d="M25,65 Q25,20 115,25 Q185,30 215,58 Q245,30 315,25 Q405,20 405,65 Q405,135 315,135 Q245,135 215,92 Q185,135 115,135 Q25,135 25,65 Z" fill="#E0F2FE" fill-opacity="0.85" stroke="#1E3A8A" stroke-width="6"/>
+        <path d="M55,55 Q115,40 165,55" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M265,55 Q325,40 375,55" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M25,52 L5,18 L60,12" stroke="#065F46" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M405,52 L425,18 L370,12" stroke="#065F46" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1E3A8A" letter-spacing="1.4">SAFETY EQUIPMENT • ANSI Z87.1</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">3M SecureFit Anti-Fog Safety Glasses</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: SF-GLS-301</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Schneider Square D 20A Breaker">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#065F46"/>
+  
+      <g transform="translate(225,110)">
+        <rect x="40" y="25" width="270" height="190" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="5"/>
+        <rect x="70" y="55" width="90" height="45" rx="6" fill="#065F46"/>
+        <text x="115" y="85" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">20A</text>
+        <rect x="215" y="75" width="60" height="90" rx="8" fill="#0F172A" stroke="#64748B" stroke-width="3"/>
+        <rect x="225" y="85" width="40" height="36" rx="4" fill="#FACC15"/>
+        <circle cx="95" cy="165" r="14" fill="#94A3B8" stroke="#475569" stroke-width="3"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#065F46" letter-spacing="1.4">ELECTRICAL • CIRCUIT PROTECTION</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">Schneider Square D 20A Breaker</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: EL-BRK-020</text>
+</svg>

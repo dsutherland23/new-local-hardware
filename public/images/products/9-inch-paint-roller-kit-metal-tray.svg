@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="9-Inch Paint Roller Kit &amp; Tray">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#065F46"/>
+  
+      <g transform="translate(195,115)">
+        <polygon points="30,130 330,130 380,215 10,215" fill="#CBD5E1" stroke="#475569" stroke-width="4"/>
+        <polygon points="55,148 310,148 340,198 40,198" fill="#94A3B8"/>
+        <rect x="115" y="30" width="180" height="58" rx="18" fill="#FFFFFF" stroke="#065F46" stroke-width="5"/>
+        <path d="M115,59 H90 V105 H195 V145" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="180" y="135" width="30" height="75" rx="8" fill="#065F46" stroke="#0F172A" stroke-width="3"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#065F46" letter-spacing="1.4">PAINT &amp; ACCESSORIES • 4-PIECE SET</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">9-Inch Paint Roller Kit &amp; Tray</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: PT-RLR-009</text>
+</svg>

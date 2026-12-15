@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="THHN Solid Copper Building Wire">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#B45309"/>
+  
+      <g transform="translate(215,115)">
+        <circle cx="170" cy="125" r="105" fill="none" stroke="#0F172A" stroke-width="26"/>
+        <circle cx="170" cy="125" r="76" fill="none" stroke="#1E293B" stroke-width="18"/>
+        <circle cx="170" cy="125" r="52" fill="none" stroke="#334155" stroke-width="12"/>
+        <path d="M265,165 L345,195" stroke="#0F172A" stroke-width="16" stroke-linecap="round"/>
+        <path d="M335,191 L375,206" stroke="#D97706" stroke-width="10" stroke-linecap="round"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#B45309" letter-spacing="1.4">ELECTRICAL • 600V BUILDING WIRE</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">THHN Solid Copper Building Wire</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: EL-WIR-THHN</text>
+</svg>

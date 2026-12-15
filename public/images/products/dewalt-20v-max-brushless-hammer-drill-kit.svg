@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="DeWalt 20V MAX Brushless Cordless Hammer Drill Kit">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="28" y="28" width="744" height="544" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="28" y="28" width="744" height="10" rx="5" fill="#D97706"/>
+  <g transform="translate(300, 145)">
+    <rect x="0" y="0" width="200" height="200" rx="24" fill="#D97706" fill-opacity="0.12" stroke="#D97706" stroke-width="3"/>
+    <path d="M55 135 L100 60 L145 135 Z" fill="none" stroke="#D97706" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="78" y="108" width="44" height="34" rx="4" fill="#D97706" fill-opacity="0.25" stroke="#D97706" stroke-width="4"/>
+    <circle cx="100" cy="84" r="7" fill="#D97706"/>
+  </g>
+  <text x="400" y="395" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#D97706" letter-spacing="1.5">POWER DRILLS</text>
+  <text x="400" y="438" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" fill="#0F172A">DeWalt 20V MAX Brushless</text>
+  <text x="400" y="474" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#334155">Cordless Hammer Drill Kit</text>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#64748B">SKU: TL-DRL-020</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="3-Inch Common Wire Nails (per lb)">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#334155"/>
+  
+      <g transform="translate(220,115)">
+        
+          <g transform="translate(0, 10) rotate(-6)">
+            <rect x="0" y="0" width="34" height="10" rx="3" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+            <rect x="12" y="10" width="10" height="165" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <polygon points="12,175 22,175 17,196" fill="#475569"/>
+          </g>
+          <g transform="translate(38, 28) rotate(5)">
+            <rect x="0" y="0" width="34" height="10" rx="3" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+            <rect x="12" y="10" width="10" height="165" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <polygon points="12,175 22,175 17,196" fill="#475569"/>
+          </g>
+          <g transform="translate(76, 10) rotate(-6)">
+            <rect x="0" y="0" width="34" height="10" rx="3" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+            <rect x="12" y="10" width="10" height="165" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <polygon points="12,175 22,175 17,196" fill="#475569"/>
+          </g>
+          <g transform="translate(114, 28) rotate(5)">
+            <rect x="0" y="0" width="34" height="10" rx="3" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+            <rect x="12" y="10" width="10" height="165" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <polygon points="12,175 22,175 17,196" fill="#475569"/>
+          </g>
+          <g transform="translate(152, 10) rotate(-6)">
+            <rect x="0" y="0" width="34" height="10" rx="3" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+            <rect x="12" y="10" width="10" height="165" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <polygon points="12,175 22,175 17,196" fill="#475569"/>
+          </g>
+          <g transform="translate(190, 28) rotate(5)">
+            <rect x="0" y="0" width="34" height="10" rx="3" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+            <rect x="12" y="10" width="10" height="165" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <polygon points="12,175 22,175 17,196" fill="#475569"/>
+          </g>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#334155" letter-spacing="1.4">GENERAL HARDWARE • FASTENERS</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">3-Inch Common Wire Nails (per lb)</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: GH-NAL-003</text>
+</svg>

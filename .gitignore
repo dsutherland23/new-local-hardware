@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Local PostgreSQL data & uploads
+.pgdata/
+storage/private/
+storage/public/uploads/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs & misc
+*.log
+.DS_Store
+coverage/

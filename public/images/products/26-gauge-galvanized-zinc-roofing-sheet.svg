@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="26G Galvanized Zinc Roofing Sheet">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#1E3A8A"/>
+  
+      <g transform="translate(170,110)">
+        <polygon points="40,180 420,120 450,200 70,260" fill="#CBD5E1" stroke="#64748B" stroke-width="3"/>
+        <polygon points="20,150 400,90 430,170 50,230" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+        <path d="M55,144 L85,224 M110,135 L140,215 M165,126 L195,206 M220,118 L250,198 M275,109 L305,189 M330,100 L360,180" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+        <path d="M68,142 L98,222 M123,133 L153,213 M178,124 L208,204 M233,116 L263,196 M288,107 L318,187 M343,98 L373,178" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1E3A8A" letter-spacing="1.4">ROOFING SUPPLIES</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">26G Galvanized Zinc Roofing Sheet</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: RF-ZNC-026</text>
+</svg>

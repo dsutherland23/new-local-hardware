@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="6-Inch Hollow Concrete Block">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#475569"/>
+  
+      <g transform="translate(195,125)">
+        <polygon points="30,70 120,25 390,25 300,70" fill="#CBD5E1" stroke="#475569" stroke-width="4"/>
+        <polygon points="30,70 300,70 300,210 30,210" fill="#94A3B8" stroke="#475569" stroke-width="4"/>
+        <polygon points="300,70 390,25 390,165 300,210" fill="#64748B" stroke="#334155" stroke-width="4"/>
+        <polygon points="85,55 135,34 205,34 155,55" fill="#334155"/>
+        <polygon points="215,55 265,34 335,34 285,55" fill="#334155"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#475569" letter-spacing="1.4">BUILDING MATERIALS • MASONRY</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">6-Inch Hollow Concrete Block</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: BM-BLK-006</text>
+</svg>

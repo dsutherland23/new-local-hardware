@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Stanley FatMax 25 ft Tape Measure">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#CA8A04"/>
+  
+      <g transform="translate(205,120)">
+        <rect x="40" y="30" width="210" height="195" rx="46" fill="#FACC15" stroke="#0F172A" stroke-width="6"/>
+        <rect x="70" y="60" width="150" height="135" rx="28" fill="#1E293B"/>
+        <text x="145" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="30" font-weight="900" fill="#FACC15">25 FT</text>
+        <rect x="245" y="168" width="145" height="36" fill="#FDE047" stroke="#0F172A" stroke-width="4"/>
+        <path d="M265,168 V184 M285,168 V192 M305,168 V184 M325,168 V192 M345,168 V184 M365,168 V192" stroke="#0F172A" stroke-width="3"/>
+        <rect x="386" y="164" width="12" height="54" rx="2" fill="#64748B" stroke="#0F172A" stroke-width="3"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#CA8A04" letter-spacing="1.4">TOOLS &amp; EQUIPMENT • MEASURING</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">Stanley FatMax 25 ft Tape Measure</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: TL-MSR-025</text>
+</svg>

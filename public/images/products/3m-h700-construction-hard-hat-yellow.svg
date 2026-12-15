@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="3M H-700 Construction Hard Hat">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#CA8A04"/>
+  
+      <g transform="translate(215,110)">
+        <path d="M50,185 C50,80 110,30 185,30 C260,30 320,80 320,185 Z" fill="#FACC15" stroke="#854D0E" stroke-width="5"/>
+        <path d="M155,34 C160,15 210,15 215,34 L220,115 L150,115 Z" fill="#EAB308" stroke="#854D0E" stroke-width="3"/>
+        <path d="M20,185 Q185,165 360,192 Q355,214 315,214 L50,206 Q20,204 20,185 Z" fill="#EAB308" stroke="#854D0E" stroke-width="4"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#CA8A04" letter-spacing="1.4">SAFETY EQUIPMENT • ANSI TYPE I</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">3M H-700 Construction Hard Hat</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: SF-HLM-700</text>
+</svg>

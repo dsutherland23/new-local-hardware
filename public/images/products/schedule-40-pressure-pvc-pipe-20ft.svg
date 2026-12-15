@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Schedule 40 Pressure PVC Pipe (20 ft Length)">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="28" y="28" width="744" height="544" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="28" y="28" width="744" height="10" rx="5" fill="#0369A1"/>
+  <g transform="translate(300, 145)">
+    <rect x="0" y="0" width="200" height="200" rx="24" fill="#0369A1" fill-opacity="0.12" stroke="#0369A1" stroke-width="3"/>
+    <path d="M55 135 L100 60 L145 135 Z" fill="none" stroke="#0369A1" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="78" y="108" width="44" height="34" rx="4" fill="#0369A1" fill-opacity="0.25" stroke="#0369A1" stroke-width="4"/>
+    <circle cx="100" cy="84" r="7" fill="#0369A1"/>
+  </g>
+  <text x="400" y="395" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#0369A1" letter-spacing="1.5">PVC PIPES</text>
+  <text x="400" y="438" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" fill="#0F172A">Schedule 40 Pressure PVC Pipe</text>
+  <text x="400" y="474" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#334155">(20 ft Length)</text>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#64748B">SKU: PL-PVC-040</text>
+</svg>

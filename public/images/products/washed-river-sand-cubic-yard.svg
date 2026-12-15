@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Washed River Sand (Cubic Yard)">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="10" rx="5" fill="#78716C"/>
+  
+      <g transform="translate(180,145)">
+        <path d="M20,195 Q110,45 220,35 Q330,45 420,195 Z" fill="#D6C7B2" stroke="#78716C" stroke-width="4"/>
+        <path d="M130,195 Q220,75 310,195 Z" fill="#C4B299" opacity="0.7"/>
+        <circle cx="150" cy="145" r="4" fill="#78716C"/><circle cx="210" cy="115" r="4" fill="#78716C"/>
+        <circle cx="265" cy="155" r="4" fill="#78716C"/><circle cx="310" cy="175" r="4" fill="#78716C"/>
+        <circle cx="185" cy="170" r="3" fill="#78716C"/><circle cx="240" cy="135" r="3" fill="#78716C"/>
+      </g>
+  <text x="400" y="445" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#78716C" letter-spacing="1.4">BUILDING MATERIALS • AGGREGATE</text>
+  <text x="400" y="488" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#0F172A">Washed River Sand (Cubic Yard)</text>
+  <text x="400" y="532" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">SKU: BM-SND-001</text>
+</svg>

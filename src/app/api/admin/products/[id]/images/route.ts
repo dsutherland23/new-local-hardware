@@ -4,7 +4,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { query, queryOne, withTransaction } from "@/lib/db";
 import { getSessionUser, isManagerOrAdmin } from "@/lib/auth";
-import { savePublicProductImage } from "@/lib/storage";
+import { savePublicProductImage, deleteUploadedFileByUrl } from "@/lib/storage";
 import { logAudit } from "@/lib/audit";
 
 const MAX_IMAGES_PER_PRODUCT = 10;
@@ -77,7 +77,7 @@ export async function POST(
 
     for (const file of rawFiles) {
       const buffer = Buffer.from(await file.arrayBuffer());
-      const saved = savePublicProductImage(buffer);
+      const saved = await savePublicProductImage(buffer);
       const isPrimary = !hasPrimary;
       hasPrimary = true;
 
@@ -215,8 +215,9 @@ export async function DELETE(
     );
   }
 
-  // Safely clean up dynamically uploaded files under public/uploads/products/
+  // Clean up from DB uploaded_files or local disk
   if (img.url.startsWith("/api/uploads/products/")) {
+    await deleteUploadedFileByUrl(img.url);
     const fname = path.basename(img.url);
     const full = path.join(process.cwd(), "public", "uploads", "products", fname);
     if (fs.existsSync(full)) {

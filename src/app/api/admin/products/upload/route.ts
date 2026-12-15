@@ -21,7 +21,7 @@ export async function POST(request: Request) {
     }
 
     const buffer = Buffer.from(await file.arrayBuffer());
-    const saved = savePublicProductImage(buffer);
+    const saved = await savePublicProductImage(buffer);
 
     if (productId) {
       await query("UPDATE product_images SET is_primary = FALSE WHERE product_id = $1", [productId]);

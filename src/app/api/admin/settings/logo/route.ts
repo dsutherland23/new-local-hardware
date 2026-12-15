@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     }
 
     const buffer = Buffer.from(await file.arrayBuffer());
-    const saved = savePublicBrandLogo(buffer);
+    const saved = await savePublicBrandLogo(buffer);
 
     const current = await getSetting("business_profile");
     await updateSetting("business_profile", { ...current, logoUrl: saved.publicUrl }, user!.id);

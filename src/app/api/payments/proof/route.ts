@@ -41,7 +41,7 @@ export async function POST(request: Request) {
 
     const arrayBuffer = await file.arrayBuffer();
     const buffer = Buffer.from(arrayBuffer);
-    const saved = savePrivatePaymentProof(buffer);
+    const saved = await savePrivatePaymentProof(buffer);
 
     const payment = await queryOne<{ id: string }>(
       "SELECT id FROM payments WHERE order_id = $1 ORDER BY created_at DESC LIMIT 1",

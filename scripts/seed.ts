@@ -36,7 +36,9 @@ function ensureProductSvg(slug: string, title: string, category: string, accent:
   <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#64748B">SKU: ${sku}</text>
 </svg>`;
 
-  fs.writeFileSync(filePath, svg, "utf8");
+  if (!fs.existsSync(filePath)) {
+    fs.writeFileSync(filePath, svg, "utf8");
+  }
   return `/images/products/${filename}`;
 }
 
@@ -960,8 +962,11 @@ async function seed() {
       const productId = res.rows[0].id;
       productIdMap.set(p.slug, productId);
 
-      // Generate local crisp product image
-      const imgUrl = ensureProductSvg(p.slug, p.name, p.sub, p.accent, p.sku);
+      // Prefer generated studio .jpg photo if present in public/images/products/, else fallback SVG
+      const jpgPath = path.join(process.cwd(), "public", "images", "products", `${p.slug}.jpg`);
+      const imgUrl = fs.existsSync(jpgPath)
+        ? `/images/products/${p.slug}.jpg`
+        : ensureProductSvg(p.slug, p.name, p.sub, p.accent, p.sku);
       const imgCheck = await client.query("SELECT id FROM product_images WHERE product_id = $1 LIMIT 1", [productId]);
       if (imgCheck.rowCount === 0) {
         await client.query(
@@ -1025,13 +1030,15 @@ async function seed() {
       [paintCatId]
     );
 
-    // 10. Banners
+    // 10. Banners (3-slide auto-scrolling hero carousel + promo banner)
     const bannerCount = await client.query("SELECT count(*)::int AS c FROM banners");
     if (bannerCount.rows[0].c === 0) {
       await client.query(
-        `INSERT INTO banners (title, subtitle, badge_text, cta_label, cta_href, placement, display_order, is_active) VALUES
-        ('Quality Building Materials & Hardware — Delivered Across Jamaica', 'Shop cement, lumber, roofing, plumbing, electrical, paint, and pro-grade tools with real-time stock and islandwide delivery or Kingston pickup.', 'ISLANDWIDE HARDWARE', 'Shop All Departments', '/shop', 'hero', 1, TRUE),
-        ('Contractors & Homeowners: Save 10% on Orders Over J$15,000', 'Use code BUILD10 at checkout on eligible hardware, tools, and building supplies.', 'LIMITED PROMOTION', 'View Current Specials', '/specials', 'promo', 2, TRUE)`
+        `INSERT INTO banners (title, subtitle, badge_text, image_url, cta_label, cta_href, placement, display_order, is_active) VALUES
+        ('Quality Building Materials & Hardware — Delivered Across Jamaica', 'Shop cement, treated lumber, corrugated zinc, plumbing, electrical, and paint with real-time stock and islandwide delivery or free store pickup.', 'ISLANDWIDE HARDWARE', '/images/banners/hero-building-materials.jpg', 'Shop All Departments', '/shop', 'hero', 1, TRUE),
+        ('Pro Power Tools Sale — DeWalt 20V Hammer Drill Now J$34,900', 'Save J$3,600 on brushless cordless drills, angle grinders, and jobsite hand tools. Use code BUILD10 for an extra 10% off orders over J$15,000.', 'FEATURED PROMO • SAVE 10%', '/images/banners/hero-power-tools.jpg', 'Shop Power Tools', '/category/tools-and-equipment', 'hero', 2, TRUE),
+        ('Paint & Plumbing Deals — J$1,500 Off Paint & Accessories', 'Refresh your home with tropical-grade Berger & Sherwin-Williams paints plus Schedule 40 PVC pipes and tanks. Use code PAINT1500 at checkout.', 'PAINT & PLUMBING SPECIAL', '/images/banners/hero-paint-plumbing.jpg', 'Shop Paint & Supplies', '/category/paint-and-accessories', 'hero', 3, TRUE),
+        ('Contractors & Homeowners: Save 10% on Orders Over J$15,000', 'Use code BUILD10 at checkout on eligible hardware, tools, and building supplies.', 'LIMITED PROMOTION', '', 'View Current Specials', '/specials', 'promo', 4, TRUE)`
       );
     }
 

@@ -5,20 +5,30 @@ const globalForDb = globalThis as unknown as {
 };
 
 function getConnectionString(): string {
-  const url = process.env.DATABASE_URL;
+  const url =
+    process.env.DATABASE_URL ||
+    process.env.POSTGRES_URL ||
+    process.env.POSTGRES_PRISMA_URL;
   if (!url) {
     return "postgresql://hardware_app@localhost:54329/hardware_store";
   }
   return url;
 }
 
+const connectionString = getConnectionString();
+const isLocalDb =
+  connectionString.includes("localhost") ||
+  connectionString.includes("127.0.0.1") ||
+  connectionString.includes("/tmp");
+
 export const pool: Pool =
   globalForDb.pgPool ??
   new Pool({
-    connectionString: getConnectionString(),
-    max: 20,
+    connectionString,
+    ssl: isLocalDb ? undefined : { rejectUnauthorized: false },
+    max: 10,
     idleTimeoutMillis: 30000,
-    connectionTimeoutMillis: 5000,
+    connectionTimeoutMillis: 10000,
   });
 
 if (process.env.NODE_ENV !== "production") {
